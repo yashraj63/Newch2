@@ -97,15 +97,15 @@ def s_zepto(cv, t, A):
         a1 = eo(prog(t, V(54.5), V(55.4))) * ga
         c1 = cnt(t, 55.34, 56.3)
         if a1 > 0.01:
-            bigtxt(cv, t, f'${7.0 * c1:.1f}B', 'Black', 190, WHITE, 620, 560, a1, 56.3)
-            dt(cv, 'PEAK VALUATION  ·  OCT 2025', 'SemiBold', 26, GRAY, 620, 690, a1, sp=3)
+            bigtxt(cv, t, f'${7.0 * c1:.1f}B', 'Black', 190, WHITE, 520, 560, a1, 56.3)
+            dt(cv, 'PEAK VALUATION  ·  OCT 2025', 'SemiBold', 26, GRAY, 520, 690, a1, sp=3)
         la = eio(prog(t, V(56.4), V(57.4)))
-        if la > 0.01: line(cv, (860, 560), (860 + 280 * la, 560), GRAY, 8, ga)
+        if la > 0.01: line(cv, (860, 560), (860 + 200 * la, 560), GRAY, 8, ga)
         a2 = eo(prog(t, V(57.3), V(57.9))) * ga
         c2 = cnt(t, 57.52, 58.5)
         if a2 > 0.01:
-            bigtxt(cv, t, f'${4.5 * c2:.1f}B', 'Black', 190, ACC, 1300, 560, a2, 58.5)
-            dt(cv, 'PROPOSED PRE-IPO', 'SemiBold', 26, GRAY, 1300, 690, a2, sp=3)
+            bigtxt(cv, t, f'${4.5 * c2:.1f}B', 'Black', 190, ACC, 1400, 560, a2, 58.5)
+            dt(cv, 'PROPOSED PRE-IPO', 'SemiBold', 26, GRAY, 1400, 690, a2, sp=3)
         pl(cv, t, 58.9, 59.5, W / 2, 830, '-36% DROP', 46, RED, WHITE)
     lower(cv, t, 41.0, 59.5, 'ZEPTO UDRHP (FY26)  |  BUSINESS STANDARD  |  FORTUNE INDIA (2026)', 1010)
 
@@ -186,10 +186,10 @@ def s_close(cv, t, A):
     dt(cv, 'THE BIGGER QUESTION', 'Black', 92, WHITE, W / 2, 230, eo(prog(t, t0, t0 + 0.4)) * ga, dy=(1 - eo(prog(t, t0, t0 + 0.4))) * 24)
     a2 = eo(prog(t, V(127.6), V(128.0))) * ga
     dt(cv, 'WHERE DOES INDIA INVEST?', 'Black', 92, ACC, W / 2, 340, a2, dy=(1 - eo(prog(t, V(127.6), V(128.1)))) * 24)
-    cxs = (480, 960, 1440)
+    cxs = (330, 800, 1450)
     for (txt, a0), cx in zip((('CAPITAL', 128.5), ('TALENT', 129.22), ('ENTREPRENEURIAL POTENTIAL', 129.98)), cxs):
         p = back(prog(t, V(a0), V(a0) + 0.4))
-        if p > 0.02: pill(cv, cx if cx != 1440 else 1440, 600, txt, 34 if cx == 1440 else 46, SLATE, WHITE, ga, scale=p)
+        if p > 0.02: pill(cv, cx, 600, txt, 46, SLATE, WHITE, ga, scale=p)
     la = eo(prog(t, V(131.3), V(132.3)))
     if la > 0.01:
         for cx in cxs: line(cv, (cx, 660), (cx + (960 - cx) * la * 0.999, 660 + 150 * la), GRAY, 5, ga)
