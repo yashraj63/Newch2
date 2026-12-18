@@ -186,10 +186,10 @@ def s_close(cv, t, A):
     dt(cv, 'THE BIGGER QUESTION', 'Black', 92, WHITE, W / 2, 230, eo(prog(t, t0, t0 + 0.4)) * ga, dy=(1 - eo(prog(t, t0, t0 + 0.4))) * 24)
     a2 = eo(prog(t, V(127.6), V(128.0))) * ga
     dt(cv, 'WHERE DOES INDIA INVEST?', 'Black', 92, ACC, W / 2, 340, a2, dy=(1 - eo(prog(t, V(127.6), V(128.1)))) * 24)
-    cxs = (330, 800, 1450)
+    cxs = (440, 960, 1480)
     for (txt, a0), cx in zip((('CAPITAL', 128.5), ('TALENT', 129.22), ('ENTREPRENEURIAL POTENTIAL', 129.98)), cxs):
         p = back(prog(t, V(a0), V(a0) + 0.4))
-        if p > 0.02: pill(cv, cx, 600, txt, 46, SLATE, WHITE, ga, scale=p)
+        if p > 0.02: pill(cv, cx, 600, txt, 40, SLATE, WHITE, ga, scale=p)
     la = eo(prog(t, V(131.3), V(132.3)))
     if la > 0.01:
         for cx in cxs: line(cv, (cx, 660), (cx + (960 - cx) * la * 0.999, 660 + 150 * la), GRAY, 5, ga)
